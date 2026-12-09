@@ -3,10 +3,16 @@ variable "key_vault_access_policy_lookup" {
 Map of key_vault_access_policy_lookup, attributes below
 Required:
     - name
+Optional:
+    - timeouts (block):
+        - read (optional)
 EOT
 
   type = map(object({
     name = string
+    timeouts = optional(object({
+      read = optional(string)
+    }))
   }))
   validation {
     condition = alltrue([

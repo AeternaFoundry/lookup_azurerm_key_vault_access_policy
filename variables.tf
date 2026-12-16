@@ -20,7 +20,7 @@ EOT
         contains(["Key Management", "Secret Management", "Certificate Management", "Key & Secret Management", "Key & Certificate Management", "Secret & Certificate Management", "Key, Secret, & Certificate Management"], v.name)
       )
     ])
-    error_message = "must be one of: Key Management, Secret Management, Certificate Management, Key & Secret Management, Key & Certificate Management, Secret & Certificate Management, Key, Secret, & Certificate Management"
+    error_message = "must be one of: \"Key Management\", \"Secret Management\", \"Certificate Management\", \"Key & Secret Management\", \"Key & Certificate Management\", \"Secret & Certificate Management\", \"Key, Secret, & Certificate Management\""
   }
 }
 
